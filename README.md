@@ -5,7 +5,7 @@
 I am a graduate student <a href="https://msu.edu/" target="_blank">@MSU</a>. I enjoy problem-solving, listening to music, and working out. 
 
 - 🔭 I’m currently working on my first solo trip logistics. 
-- 🌱 I’m currently learning about Freudian slips and his other theories. 
+- 🌱 I’m currently learning about space junk and the Kessler syndrome. 
 - 📕 I'm currently reading The Running Man by Stephen King. 
 - 👯 I’m looking to collaborate on the NFL Big Data Bowl 2027 Kaggle competition. 
 - 💬 Ask me about anime, credit cards, and weightlifting. 
